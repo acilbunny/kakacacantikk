@@ -143,7 +143,7 @@
       <input
         id="pinInput"
         type="password"
-        placeholder="discordonline"
+        placeholder="Ketik kata sandi di sini..."
         autocomplete="off"
         class="w-full px-4 py-2.5 rounded-full border border-[#C7DFF5] bg-[#F3F9FF] text-[#1E3A52] text-sm text-center focus:outline-none focus:ring-2 focus:ring-[#4A89C4] mb-4"
       />
@@ -244,7 +244,7 @@
     const submitPinBtn = document.getElementById('submitPinBtn');
 
     // Ganti kata sandi di sini sesuai mau kamu
-    const SECRET_PIN = 'kakaaca';
+    const SECRET_PIN = 'different hit different';
 
     let toastTimer = null;
     function showToast(message) {
@@ -269,7 +269,7 @@
     function checkPinAndOpen() {
       const entered = pinInput.value.trim();
       if (entered !== SECRET_PIN) {
-        showToast('Kata sandi salah! Coba lagi ya.');
+        showToast('wah, bukan kak aca nih yang buka.');
         pinInput.focus();
         return;
       }
